@@ -8,6 +8,11 @@ entrypoint prints the single line the agent offers in its defence.
 
 from datetime import datetime
 
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
 from cron_confessions import confess, parse
 
 EXCUSE = (
